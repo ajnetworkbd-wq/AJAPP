@@ -1,0 +1,15 @@
+[
+{"vendor":"V-SOL","model":"V1600D-MINI","tech":"EPON","pon":4,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600D","tech":"EPON","pon":4,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600D4","tech":"EPON","pon":4,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600D4-DP","tech":"EPON","pon":4,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600D4-L","tech":"EPON","pon":4,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600D8","tech":"EPON","pon":8,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600D8-DP","tech":"EPON","pon":8,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600E08-DP","tech":"EPON","pon":8,"onu_per_pon":64},
+{"vendor":"V-SOL","model":"V1600GS","tech":"GPON","pon":1,"onu_per_pon":128},
+{"vendor":"V-SOL","model":"V1600G0","tech":"GPON","pon":4,"onu_per_pon":128},
+{"vendor":"V-SOL","model":"V1600G0-B","tech":"GPON","pon":4,"onu_per_pon":128},
+{"vendor":"V-SOL","model":"V1600G1","tech":"GPON","pon":8,"onu_per_pon":128},
+{"vendor":"V-SOL","model":"V1600G1-B","tech":"GPON","pon":8,"onu_per_pon":128}
+]
